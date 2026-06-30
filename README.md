@@ -40,14 +40,4 @@ myshell:/home/user$ exit
 - Parsing and tokenizing shell input
 - Signal/process lifecycle handling
 
-## Possible Extensions (good talking points for interviews)
-- Add support for environment variable expansion (`$VAR`)
-- Add job control (`fg`, `bg`, `jobs`)
-- Add wildcard/globbing support
-- Add signal handling for Ctrl+C without killing the shell itself
-- Persist history to a `.myshell_history` file across sessions
 
-## Resume Bullet (suggested)
-"Built a Unix shell in C supporting process execution, I/O redirection, pipes,
-and background job handling using fork/exec/wait and file descriptor
-manipulation — strengthening understanding of OS process management."
